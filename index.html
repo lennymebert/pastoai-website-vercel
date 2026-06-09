@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pasto AI — Your Ingredients, Endless Recipes</title>
+  <meta name="description" content="Snap your ingredients, get personalized recipes instantly. Pasto AI uses computer vision to identify what's in your kitchen and suggests delicious meals.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800;9..40,900&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/logo-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <img src="assets/logo-horizontal.svg" alt="Pasto AI" class="nav__logo-img">
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="#how-it-works" class="nav__link">How it Works</a>
+        <a href="#features" class="nav__link">Features</a>
+        <a href="#demo" class="nav__link">Demo</a>
+      </div>
+      <a href="#download" class="nav__cta btn btn--small">Get the App</a>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#how-it-works" class="mobile-menu__link">How it Works</a>
+    <a href="#features" class="mobile-menu__link">Features</a>
+    <a href="#demo" class="mobile-menu__link">Demo</a>
+    <a href="#download" class="btn btn--full">Get the App</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero__food-grid">
+      <img src="assets/food/pineapple.png" alt="Pineapple" class="hero__food hero__food--1" loading="eager">
+      <img src="assets/food/pepper.png" alt="Red Pepper" class="hero__food hero__food--2" loading="eager">
+      <img src="assets/food/ginger.png" alt="Ginger" class="hero__food hero__food--3" loading="eager">
+      <img src="assets/food/cherry.png" alt="Cherries" class="hero__food hero__food--4" loading="eager">
+      <img src="assets/food/lemon.png" alt="Lemon" class="hero__food hero__food--5" loading="eager">
+      <img src="assets/food/blackberry.png" alt="Blackberry" class="hero__food hero__food--6" loading="eager">
+      <img src="assets/food/corn.png" alt="Corn" class="hero__food hero__food--7" loading="eager">
+      <img src="assets/food/carrot.png" alt="Carrot" class="hero__food hero__food--8" loading="eager">
+      <img src="assets/food/garlic.png" alt="Garlic" class="hero__food hero__food--9" loading="eager">
+      <img src="assets/food/zucchini.png" alt="Zucchini" class="hero__food hero__food--10" loading="eager">
+      <img src="assets/food/chocolate.png" alt="Chocolate" class="hero__food hero__food--11" loading="eager">
+      <img src="assets/food/potato.png" alt="Potato" class="hero__food hero__food--12" loading="eager">
+    </div>
+
+    <div class="hero__content">
+      <div class="hero__badge reveal">
+        <span class="hero__badge-dot"></span>
+        AI-Powered Recipe Discovery
+      </div>
+      <h1 class="hero__title reveal">
+        Your Ingredients.<br>
+        <span class="hero__title-accent">Endless Recipes.</span>
+      </h1>
+      <p class="hero__subtitle reveal">
+        Snap a photo of what's in your kitchen. Pasto AI identifies your ingredients and crafts personalized recipes in seconds.
+      </p>
+      <div class="hero__actions reveal">
+        <a href="https://apps.apple.com/us/app/pasto-ai-recipe-generator/id6754225250" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--large">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          Download Free
+        </a>
+        <a href="#demo" class="btn btn--ghost btn--large">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          Watch Demo
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__phone reveal-phone">
+      <img src="assets/app/scan-recipe.png" alt="Pasto AI - Recipe detail screen" class="hero__phone-device">
+    </div>
+
+  </section>
+
+  <!-- How It Works -->
+  <section class="section how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">How it Works</span>
+        <h2 class="section__title">From Fridge to Fork<br>in 3 Simple Steps</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step__number">01</div>
+          <div class="step__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          </div>
+          <h3 class="step__title">Snap Your Ingredients</h3>
+          <p class="step__desc">Open the app, point your camera at your ingredients. Our AI identifies everything instantly.</p>
+        </div>
+        <div class="step__connector reveal">
+          <svg width="80" height="2" viewBox="0 0 80 2"><line x1="0" y1="1" x2="80" y2="1" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/></svg>
+        </div>
+        <div class="step reveal">
+          <div class="step__number">02</div>
+          <div class="step__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <h3 class="step__title">Get Recipe Matches</h3>
+          <p class="step__desc">Choose from dozens of recipes tailored to exactly what you have on hand. Filter by cuisine, time, or diet.</p>
+        </div>
+        <div class="step__connector reveal">
+          <svg width="80" height="2" viewBox="0 0 80 2"><line x1="0" y1="1" x2="80" y2="1" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/></svg>
+        </div>
+        <div class="step reveal">
+          <div class="step__number">03</div>
+          <div class="step__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 class="step__title">Cook & Enjoy</h3>
+          <p class="step__desc">Follow step-by-step instructions with nutritional info. Save your favorites for next time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">Features</span>
+        <h2 class="section__title">Smart Cooking,<br>Made Simple</h2>
+      </div>
+
+      <div class="features__grid">
+        <div class="feature-card feature-card--large reveal">
+          <div class="feature-card__visual">
+            <div class="feature-card__phone">
+              <img src="assets/app/scan-camera.png" alt="Scanning ingredients with the camera" class="feature-card__screen">
+            </div>
+          </div>
+          <div class="feature-card__content">
+            <span class="feature-card__label">AI Vision</span>
+            <h3 class="feature-card__title">Instant Ingredient<br>Recognition</h3>
+            <p class="feature-card__desc">Point your camera at any ingredient. Our computer vision model identifies it in milliseconds — with calorie counts, macros, and protein info included.</p>
+          </div>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="feature-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </div>
+          <h3 class="feature-card__title">Smart Filters</h3>
+          <p class="feature-card__desc">Filter recipes by cuisine, prep time, dietary needs, and difficulty level.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="feature-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3 class="feature-card__title">Save Favorites</h3>
+          <p class="feature-card__desc">Build your personal cookbook. Save recipes you love and revisit them anytime.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="feature-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+          </div>
+          <h3 class="feature-card__title">Nutrition Tracking</h3>
+          <p class="feature-card__desc">See calories, protein, fat, and carbs for every recipe. Eat smarter, not harder.</p>
+        </div>
+
+        <div class="feature-card feature-card--large feature-card--reverse reveal">
+          <div class="feature-card__visual">
+            <div class="feature-card__phone feature-card__phone--wide">
+              <img src="assets/app/scan-steps.png" alt="Step-by-step cooking instructions" class="feature-card__screen">
+            </div>
+          </div>
+          <div class="feature-card__content">
+            <span class="feature-card__label">Recipes</span>
+            <h3 class="feature-card__title">Beautiful Step-by-Step<br>Instructions</h3>
+            <p class="feature-card__desc">Every recipe comes with detailed instructions, cook times, serving sizes, and gorgeous food photography. From quick 15-minute meals to weekend projects.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo / Video -->
+  <section class="section demo" id="demo">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">See it in Action</span>
+        <h2 class="section__title">Watch Pasto AI<br>Work its Magic</h2>
+      </div>
+
+      <div class="demo__video-wrap reveal">
+        <video class="demo__video" poster="" playsinline muted loop>
+          <source src="assets/app/demo-video.mp4" type="video/mp4">
+        </video>
+        <button class="demo__play-btn" id="playBtn" aria-label="Play demo video">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee / Social Proof -->
+  <section class="marquee">
+    <div class="marquee__track">
+      <div class="marquee__content">
+        <span class="marquee__item">Scan Ingredients</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Get Recipes</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Track Nutrition</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Save Favorites</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Cook Smarter</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Zero Waste</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">AI Powered</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Scan Ingredients</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Get Recipes</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Track Nutrition</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Save Favorites</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Cook Smarter</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Zero Waste</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">AI Powered</span>
+        <span class="marquee__dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download CTA -->
+  <section class="section cta" id="download">
+    <div class="container">
+      <div class="cta__inner reveal">
+        <div class="cta__food-float">
+          <img src="assets/food/lemon.png" alt="" class="cta__food cta__food--1" aria-hidden="true">
+          <img src="assets/food/pepper.png" alt="" class="cta__food cta__food--2" aria-hidden="true">
+          <img src="assets/food/garlic.png" alt="" class="cta__food cta__food--3" aria-hidden="true">
+        </div>
+        <span class="section__label">Ready to Cook?</span>
+        <h2 class="cta__title">Start Cooking Smarter<br>Today — It's Free</h2>
+        <p class="cta__desc">Join thousands who've transformed how they cook. Available now on the App Store.</p>
+        <div class="cta__buttons">
+          <a href="https://apps.apple.com/us/app/pasto-ai-recipe-generator/id6754225250" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--large">
+            <svg width="20" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            Download on the App Store
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">
+            <img src="assets/logo-horizontal.svg" alt="Pasto AI" class="footer__logo-img">
+          </a>
+          <p class="footer__tagline">Your AI-powered kitchen companion.</p>
+          <a href="mailto:pastoai@pastoai.com" class="footer__email">pastoai@pastoai.com</a>
+        </div>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/pastoaiapp/" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Instagram">
+            <img src="assets/icons/instagram.svg" alt="Instagram" width="24" height="24">
+          </a>
+          <a href="https://www.tiktok.com/@pastoaiapp" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="TikTok">
+            <img src="assets/icons/tiktok.svg" alt="TikTok" width="24" height="24">
+          </a>
+          <a href="https://www.youtube.com/@gustoaiapp" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="YouTube">
+            <img src="assets/icons/youtube.svg" alt="YouTube" width="24" height="24">
+          </a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Pasto AI. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

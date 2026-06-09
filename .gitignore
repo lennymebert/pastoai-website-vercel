@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+**/.DS_Store
+
+# Local dev / preview config
+.claude/
+
+# Unused source originals (kept locally, not part of the deployed site)
+/*.png
+/*.mp4
+/*.svg
+
+# Replaced/unused assets
+assets/app/screen-ingredients.png
+assets/app/screen-recipe.png
