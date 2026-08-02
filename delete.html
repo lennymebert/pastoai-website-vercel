@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delete Account or Data — Pasto AI</title>
+  <meta name="description" content="Request deletion of your Pasto AI account or your personal data.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800;9..40,900&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/logo-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <img src="assets/logo-horizontal.svg" alt="Pasto AI" class="nav__logo-img">
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="index.html#how-it-works" class="nav__link">How it Works</a>
+        <a href="index.html#features" class="nav__link">Features</a>
+        <a href="index.html#demo" class="nav__link">Demo</a>
+      </div>
+      <a href="index.html#download" class="nav__cta btn btn--small">Get the App</a>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html#how-it-works" class="mobile-menu__link">How it Works</a>
+    <a href="index.html#features" class="mobile-menu__link">Features</a>
+    <a href="index.html#demo" class="mobile-menu__link">Demo</a>
+    <a href="index.html#download" class="btn btn--full">Get the App</a>
+  </div>
+
+  <!-- Deletion Request -->
+  <main class="section legal">
+    <div class="container container--narrow">
+      <div class="legal__header">
+        <span class="section__label">Account &amp; Data</span>
+        <h1 class="section__title">Deletion Request</h1>
+        <p class="legal__updated">Request deletion of your Pasto AI account or your personal data. We will process your request within 30 days.</p>
+      </div>
+
+      <form class="delete-form" id="deleteForm" novalidate>
+        <div class="delete-form__field">
+          <label for="email" class="delete-form__label">Your email address</label>
+          <input type="email" id="email" name="email" class="delete-form__input" placeholder="you@example.com" required autocomplete="email">
+          <p class="delete-form__hint">Use the email address linked to your Pasto AI account.</p>
+        </div>
+
+        <fieldset class="delete-form__field">
+          <legend class="delete-form__label">What would you like to delete?</legend>
+
+          <label class="delete-form__checkbox">
+            <input type="checkbox" id="deleteAccount" name="deleteAccount">
+            <span class="delete-form__checkbox-box" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <span class="delete-form__checkbox-text">
+              <strong>Delete my account</strong>
+              Permanently deletes your Pasto AI account, including your profile, saved recipes, and preferences.
+            </span>
+          </label>
+
+          <label class="delete-form__checkbox">
+            <input type="checkbox" id="deleteData" name="deleteData">
+            <span class="delete-form__checkbox-box" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <span class="delete-form__checkbox-text">
+              <strong>Delete my data</strong>
+              Permanently deletes personal data associated with your account, such as scanned photos and usage history.
+            </span>
+          </label>
+        </fieldset>
+
+        <p class="delete-form__error" id="formError" role="alert" hidden></p>
+
+        <button type="submit" class="btn btn--primary btn--large delete-form__submit">Submit Deletion Request</button>
+        <p class="delete-form__hint delete-form__hint--center">This opens an email to pastoai@pastoai.com with your request pre-filled. You can also email us directly.</p>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="index.html" class="nav__logo">
+            <img src="assets/logo-horizontal.svg" alt="Pasto AI" class="footer__logo-img">
+          </a>
+          <p class="footer__tagline">Your AI-powered kitchen companion.</p>
+          <a href="mailto:pastoai@pastoai.com" class="footer__email">pastoai@pastoai.com</a>
+        </div>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/pastoaiapp/" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Instagram">
+            <img src="assets/icons/instagram.svg" alt="Instagram" width="24" height="24">
+          </a>
+          <a href="https://www.tiktok.com/@pastoaiapp" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="TikTok">
+            <img src="assets/icons/tiktok.svg" alt="TikTok" width="24" height="24">
+          </a>
+          <a href="https://www.youtube.com/@gustoaiapp" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="YouTube">
+            <img src="assets/icons/youtube.svg" alt="YouTube" width="24" height="24">
+          </a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__legal">
+          <a href="privacy.html" class="footer__legal-link">Privacy &amp; Terms</a>
+          <span class="footer__legal-sep">·</span>
+          <a href="delete.html" class="footer__legal-link">Delete Account</a>
+        </div>
+        <p>&copy; 2025 Pasto AI. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('deleteForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const email = document.getElementById('email').value.trim();
+      const wantsAccount = document.getElementById('deleteAccount').checked;
+      const wantsData = document.getElementById('deleteData').checked;
+      const error = document.getElementById('formError');
+
+      error.hidden = true;
+
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        error.textContent = 'Please enter a valid email address.';
+        error.hidden = false;
+        return;
+      }
+
+      if (!wantsAccount && !wantsData) {
+        error.textContent = 'Please select at least one option.';
+        error.hidden = false;
+        return;
+      }
+
+      const requests = [];
+      if (wantsAccount) requests.push('- Account deletion');
+      if (wantsData) requests.push('- Data deletion');
+
+      const subject = 'Deletion Request — Pasto AI';
+      const body = [
+        'Hello Pasto AI team,',
+        '',
+        'I would like to request the following:',
+        ...requests,
+        '',
+        'Account email: ' + email,
+        '',
+        'Thank you.'
+      ].join('\n');
+
+      window.location.href = 'mailto:pastoai@pastoai.com'
+        + '?subject=' + encodeURIComponent(subject)
+        + '&body=' + encodeURIComponent(body);
+    });
+  </script>
+</body>
+</html>

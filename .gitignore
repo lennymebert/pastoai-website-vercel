@@ -13,3 +13,6 @@
 # Replaced/unused assets
 assets/app/screen-ingredients.png
 assets/app/screen-recipe.png
+
+# Raw legal source documents (content is embedded in privacy.html)
+/legal-source/
